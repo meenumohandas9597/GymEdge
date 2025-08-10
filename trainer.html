@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Our Trainers</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="shortcut icon" href="./media/img.png" type="image/x-icon">
+
+  <!-- Tailwind (CDN) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome (CSS) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!--Google Fonts-->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+<style>
+   * {
+      font-family: "Montserrat", sans-serif;
+
+    }
+</style>
+
+</head>
+
+<body class="bg-white">
+   <!-- header -->
+  <header class="bg-white backdrop-blur-sm fixed top-0 left-0 w-full z-50 text-black ">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between px-6 py-4">
+
+      <!-- Logo -->
+      <div class="font-bold leading-tight">
+        <span class="text-primary text-4xl"><span class="text-orange-600 text-4xl">G</span>YM</span><span
+          class="text-4xl"> EDGE</span><br />
+        <span class="text-md text-gray-400 ml-8">FITNESS CENTER</span>
+      </div>
+
+      <!-- Nav Links -->
+      <nav class="w-full md:w-auto mt-4 md:mt-0">
+        <ul class="flex flex-col md:flex-row gap-4 md:gap-10 font-medium text-md items-center mr-50">
+          <li class="hover:text-orange-500"><a href="./index.html">HOME</a></li>
+          <li class="hover:text-orange-500"><a href="./about.html">ABOUT</a></li>
+          <li class="hover:text-orange-500"><a href="./classes.html">CLASSES</a></li>
+          <li class="hover:text-orange-500"><a href="#">TRAINERS</a></li>
+          <li class="hover:text-orange-500"><a href="./schedule.html">SCHEDULE</a></li>
+          <li class="hover:text-orange-500"><a href="./blog.html">BLOG</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+  <!-- Hero Banner -->
+  <div class="relative bg-cover bg-center h-64 mt-20 "
+    style="background-image: url('https://t4.ftcdn.net/jpg/03/17/72/47/360_F_317724775_qHtWjnT8YbRdFNIuq5PWsSYypRhOmalS.jpg');">
+    <div class="absolute inset-0 bg-black bg-opacity-30 flex items-center justify-center">
+      <h1 class="text-5xl text-white font-bold">All Trainers</h1>
+    </div>
+  </div>
+
+  <!-- Breadcrumb -->
+  <div class="relative z-20 flex justify-center -mt-5">
+    <nav class="bg-orange-500 text-white px-6 py-2 rounded-full text-sm">
+      <a href="./index.html" class="hover:text-black">Home</a> /
+      <a href="#" class="hover:text-black">Trainers</a>
+
+    </nav>
+  </div>
+
+  <!-- Trainer Cards Grid -->
+  <div class="max-w-7xl mx-auto px-4 py-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+
+    <!-- Trainer 1 -->
+    <div class="bg-gray-100 rounded-lg overflow-hidden text-center">
+      <img src="https://radiustheme.com/demo/wordpress/gymedge/wp-content/uploads/2016/12/trainer_3.jpg"
+        alt="David Smith" class="w-full">
+      <div class="bg-orange-500 text-black py-4 rounded-b-lg">
+        <h3 class="text-lg font-bold">
+          <a href="trainer1.html" class="hover:underline hover:text-white transition-colors duration-200">
+            David Smith
+          </a>
+        </h3>
+        <p class="text-sm">Fitness Trainer</p>
+      </div>
+    </div>
+
+    <!-- Trainer 2 -->
+    <div class="bg-gray-100 rounded-lg overflow-hidden text-center">
+      <img src="https://radiustheme.com/demo/wordpress/gymedge/wp-content/uploads/2016/12/trainer_2.jpg"
+        alt="Selina Stuart" class="w-full">
+      <div class="bg-orange-500 text-black py-4 rounded-b-lg">
+        <h3 class="text-lg font-bold">
+          <a href="trainer2.html" class="hover:underline hover:text-white transition-colors duration-200">
+            Selina Stuart
+          </a>
+        </h3>
+        <p class="text-sm">Fitness Trainer</p>
+      </div>
+    </div>
+
+    <!-- Trainer 3  -->
+    <div class="bg-gray-100 rounded-lg overflow-hidden text-center">
+      <img src="https://radiustheme.com/demo/wordpress/gymedge/wp-content/uploads/2016/11/trainer.jpg" alt="John Doe"
+        class="w-full">
+      <div class="bg-orange-500 text-black py-4 rounded-b-lg">
+        <h3 class="text-lg font-bold">
+          <a href="trainer3.html" class="hover:underline hover:text-white transition-colors duration-200">
+            John Doe
+          </a>
+        </h3>
+        <p class="text-sm">Fitness Trainer</p>
+      </div>
+    </div>
+
+
+    <!--Trainer 4-->
+
+    <div class="bg-gray-100 rounded-lg overflow-hidden text-center">
+      <img src="https://radiustheme.com/demo/wordpress/gymedge/wp-content/uploads/2016/12/trainer_1.jpg"
+        alt="Jenifer Alex" class="w-full">
+      <div class="bg-orange-500 text-black py-4 rounded-b-lg">
+        <h3 class="text-lg font-bold">
+          <a href="trainer4.html" class="hover:underline hover:text-white transition-colors duration-200">
+            Jenifer Alex
+          </a>
+        </h3>
+        <p class="text-sm">Fitness Trainer</p>
+      </div>
+    </div>
+
+    <!--Trainer 5-->
+
+    <div class="bg-gray-100 rounded-lg overflow-hidden text-center">
+      <img src="https://radiustheme.com/demo/wordpress/gymedge/wp-content/uploads/2016/12/trainer_4.jpg"
+        alt="Jecy Deoko" class="w-full">
+      <div class="bg-orange-500 text-black py-4 rounded-b-lg">
+        <h3 class="text-lg font-bold">
+          <a href="trainer5.html" class="hover:underline hover:text-white transition-colors duration-200">
+            Jecy Deoko
+          </a>
+        </h3>
+        <p class="text-sm">Fitness Trainer</p>
+      </div>
+    </div>
+
+
+
+  </div>
+
+  <footer class="bg-gray-900 text-white mt-20 py-12">
+    <div class="container mx-auto px-6 grid md:grid-cols-4 gap-10 ">
+      <div>
+        <h3 class="font-bold text-2xl mb-2">About Company</h3>
+        <p class="text-gray-400 text-lg">Achieve your fitness goals with our state-of-the-art gym facilities. From
+          cardio machines to free weights, we provide the perfect environment for strength, endurance, and total body
+          transformation.</p>
+        <div class="flex space-x-2 mt-4">
+          <span class="w-4 h-4 bg-orange-500 rounded-full"></span>
+          <span class="w-4 h-4 bg-orange-500 rounded-full"></span>
+          <span class="w-4 h-4 bg-orange-500 rounded-full"></span>
+          <span class="w-4 h-4 bg-orange-500 rounded-full"></span>
+          <span class="w-4 h-4 bg-orange-500 rounded-full"></span>
+        </div>
+      </div>
+      <div class="ml-20">
+        <h3 class="font-bold mb-2 text-2xl">Follow Us on Twitter</h3>
+        <p class="text-orange-500 text-lg ">Tweets by @GymEdge</p>
+      </div>
+      <div>
+        <!-- <h3 class="font-bold mb-2 text-2xl">Flickr Photos</h3> -->
+        <div class="grid grid-cols-3 gap-2 ml-10">
+          <!-- <img src="https://live.staticflickr.com/65535/49971120798_969fd05cb8_t.jpg" alt="photo">
+          <img src="https://live.staticflickr.com/65535/49971636826_902d3d19b5_t.jpg" alt="photo">
+          <img src="https://live.staticflickr.com/65535/49971121318_284e730dea_t.jpg" alt="photo">
+          <img src="https://live.staticflickr.com/65535/49971636906_9c1bc91e4a_t.jpg" alt="photo">
+          <img src="https://live.staticflickr.com/65535/49971121403_1cb43aa23b_t.jpg" alt="photo">
+          <img src="https://live.staticflickr.com/65535/49971899867_945a724c1e_t.jpg" alt="photo"> -->
+          <a href="./index.html" class="text-gray-400 underline underline-offset-4 hover:text-orange-500">Home</a>
+          <a href="./about.html" class="text-gray-400 underline underline-offset-4 hover:text-orange-500">About</a>
+          <a href="./classes.html" class="text-gray-400 underline underline-offset-4 hover:text-orange-500">Classes</a>
+          <a href="./trainer.html" class="text-gray-400 underline underline-offset-4 hover:text-orange-500">Trainers</a>
+          <a href="./schedule.html"
+            class="text-gray-400 underline underline-offset-4 hover:text-orange-500">Schedule</a>
+
+          <a href="./blog.html" class="text-gray-400 underline underline-offset-4 hover:text-orange-500">Blog</a>
+        </div>
+      </div>
+      <div>
+        <p class="text-gray-400 text-lg">44 New Design Street, rne 005</p>
+        <p class="text-gray-400 text-lg"><i class="fa-solid fa-phone-flip text-orange-500"></i> 01800433633</p>
+        <p class="text-gray-400 text-lg"><i class="fa-solid fa-envelope text-orange-500"></i> info@gymedge.com</p>
+        <p class="text-gray-400 text-lg "><i class="fa-regular fa-mobile text-orange-500"></i> (123) 118 9999</p>
+      </div>
+    </div>
+  </footer>
+  <!-- Copyright  -->
+  <div class="p-6 bg-black">
+    <div class=" text-white flex justify-center">
+      <p>
+        © Copyright GymEdge 2016. All Right Reserved.
+        Designed and Developed by
+        <span class="text-orange-500">GymEdge</span>
+      </p>
+
+    </div>
+    <div>
+      <button onclick="window.scrollTo({ top: 0, behavior: 'smooth' })"
+        class="fixed bottom-4 right-4 p-2 border border-orange-500 text-orange-500 hover:bg-orange-500 hover:text-white rounded-sm transition-colors duration-300 ">
+        <!-- Up Arrow Icon -->
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+          stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" />
+        </svg>
+      </button>
+    </div>
+</body>
+
+</html>
